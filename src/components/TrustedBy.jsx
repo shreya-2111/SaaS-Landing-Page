@@ -1,51 +1,46 @@
 import { motion } from 'framer-motion';
+import { SiStripe, SiLinear, SiVercel, SiFramer, SiSlack } from 'react-icons/si';
 
 const TrustedBy = () => {
   const brands = [
     {
       name: 'Stripe',
-      logo: (
-        <svg viewBox="0 0 80 32" width="80" height="32" fill="currentColor">
-          <path d="M4.6 14.3c0-2.3 1.8-3.4 4.5-3.4 1.8 0 3.7.5 4.9 1.2v-2.8c-1.2-.5-2.8-.7-4.3-.7-5 0-8.2 2.7-8.2 7.7 0 6.6 8.5 5.5 8.5 9c0 2.4-1.9 3.5-4.8 3.5-2.1 0-4.3-.6-5.7-1.5v2.9c1.4.6 3.6.9 5.4.9 5.3 0 8.8-2.6 8.8-7.8-.1-6.9-9.1-5.6-9.1-9zm15.9-2.9v-2.4H17v16.1h3.5v-9.3c0-2.1 1.4-3.1 3-3.1.5 0 1 .1 1.3.2V9.4c-.4-.1-.9-.2-1.4-.2-1.9 0-3.1 1.1-3.4 2.2zm11.9 6.8c0-1.8.8-2.8 2.2-2.8 1.4 0 2.2 1 2.2 2.8v9.4h3.5V17.8c0-4-2.3-5.8-5.3-5.8-1.9 0-3.3.9-3.9 2V12h-3.4v16.1h3.5v-9.9h.2zm17.4-6.8c0-2.2 1.3-3.1 3-3.1.5 0 .9.1 1.3.2V9.4c-.4-.1-.9-.2-1.4-.2-1.9 0-3.1 1.1-3.4 2.2v-2.4H46v16.1h3.5v-9.3h.3zm12.3-6.8c0 1.2.9 2.1 2.2 2.1 1.2 0 2.2-.9 2.2-2.1 0-1.2-1-2.1-2.2-2.1-1.3 0-2.2.9-2.2 2.1zm3.5 16.1V12h-3.5v16.1h3.5zm7.3-8.1c0-4 2.5-5.9 5.6-5.9 1.9 0 3.2.7 3.8 1.6V12h3.4V31.5H80V28h-3.5v-1.6c-.6.9-1.9 1.6-3.8 1.6-3.1 0-5.6-1.9-5.6-5.9zm3.5.2c0 2.3 1.2 3.6 2.8 3.6 1.7 0 2.8-1.3 2.8-3.6s-1.1-3.6-2.8-3.6c-1.6-.1-2.8 1.2-2.8 3.6z" />
-        </svg>
-      )
+      icon: <SiStripe size={24} />,
+      color: '#635BFF'
     },
     {
       name: 'Linear',
-      logo: (
-        <svg viewBox="0 0 100 24" width="100" height="24" fill="currentColor">
-          <path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z M12 6a6 6 0 1 0 6 6 6 6 0 0 0-6-6zm0 10a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm18-7.8h3v11.6h-3V8.2zm6.6 2.4c.5-1 1.6-1.6 3-1.6 2.4 0 3.7 1.6 3.7 4v6.8H48v-6.4c0-1.6-.7-2.4-2-2.4s-2.1.8-2.1 2.4v6.4h-3.3V10.6zm19 4.3H69c0 1.6 1 2.5 2.6 2.5a2.5 2.5 0 0 0 2.2-1.3H77a5.5 5.5 0 0 1-5.3 4c-3.7 0-5.8-2.6-5.8-6 0-3.6 2.2-6.1 5.6-6.1 3.5 0 5.4 2.4 5.4 5.7a6.2 6.2 0 0 1-.1 1.2zm-2.8-2c0-1.2-.6-2.1-1.9-2.1-1.2 0-1.8.9-1.9 2.1zM89.7 10.6v1.2a3 3 0 0 0-2.8-1.5c-2.4 0-4.3 2.1-4.3 4.8 0 2.8 1.9 4.8 4.3 4.8 1.2 0 2.3-.6 2.8-1.5v1.4h3.3V10.6zm-3.8 7a2.3 2.3 0 1 1 0-4.6 2.3 2.3 0 0 1 0 4.6zm13.1-7.2c-.4-.1-.8-.2-1.2-.2-1.5 0-2.3 1-2.3 2.5v7.1H92V10.6h3.2v1.5a3 3 0 0 1 2.5-1.7 4 4 0 0 1 1.3.2z" />
-        </svg>
-      )
+      icon: <SiLinear size={20} />,
+      color: '#000000'
     },
     {
       name: 'Vercel',
-      logo: (
-        <svg viewBox="0 0 115 26" width="115" height="26" fill="currentColor">
-          <path d="M12.5 1L25 22.5H0L12.5 1zm24 6.8h3.8l3.6 10 3.6-10H51l-5.6 15h-3.8l-5.1-15zm23.8 6.4c0-3.4 2.2-5.6 5.4-5.6 3 0 5.2 2 5.4 4.8h-7.6c.1 1.2.9 2 2.3 2a2.3 2.3 0 0 0 2.1-1.4h3.2a5.4 5.4 0 0 1-5.3 4.2c-3.3 0-5.5-2.2-5.5-5.5zm7.6-1.5c0-1.2-.7-2-2.1-2a2.1 2.1 0 0 0-2.1 2h4.2zm11-4.9h3v1.5a3.3 3.3 0 0 1 3-1.7 3.8 3.8 0 0 1 1.3.2v3c-.4-.1-.8-.2-1.2-.2-1.5 0-2.3 1-2.3 2.5v7.1h-3.8V8.2zm18 3c-1.3 0-2.3.8-2.6 2h5.2a2.6 2.6 0 0 0-2.6-2zm-5.8 3.4c0-3.3 2.2-5.5 5.5-5.5 3.3 0 5.5 2.2 5.5 5.5 0 3.3-2.2 5.5-5.5 5.5-3.3 0-5.5-2.2-5.5-5.5zm16 6.1v-15h3.2v15H99zm6.6-15h3.2v15h-3.2v-15z" />
-        </svg>
-      )
+      icon: <SiVercel size={20} />,
+      color: '#000000'
     },
     {
       name: 'Framer',
-      logo: (
-        <svg viewBox="0 0 90 28" width="90" height="28" fill="currentColor">
-          <path d="M0 0h12v12H0zm0 14h12l12 12H12zm12 0V0l12 12H12zm23 2h3.4l.2-1.7h.1c.5 1.2 1.6 2 3.2 2 3 0 5.1-2.2 5.1-5.6 0-3.4-2.1-5.6-5.1-5.6-1.6 0-2.7.8-3.2 2h-.1V3h-3.6v13zm4.2-5.2c0-1.9 1.1-3 2.8-3s2.8 1.1 2.8 3-1.1 3-2.8 3-2.8-1.1-2.8-3zm13.7-3v1.5c.5-1.2 1.7-1.8 3-1.8a4 4 0 0 1 1.3.2V11c-.4-.1-.8-.2-1.2-.2-1.5 0-2.3 1-2.3 2.5v7.1h-3.6V8.2zm16 3c-1.3 0-2.3.8-2.6 2h5.2a2.6 2.6 0 0 0-2.6-2zm-5.8 3.4c0-3.3 2.2-5.5 5.5-5.5 3.3 0 5.5 2.2 5.5 5.5 0 3.3-2.2 5.5-5.5 5.5-3.3 0-5.5-2.2-5.5-5.5zm16.4-6.4h3.4l.2 1.5a3.3 3.3 0 0 1 2.7-1.7c.4 0 .8.1 1.1.2v3.3c-.4-.1-.8-.2-1.2-.2-1.5 0-2.3 1-2.3 2.5v6H84.7V8.2z" />
-        </svg>
-      )
+      icon: <SiFramer size={20} />,
+      color: '#0055FF'
     },
     {
       name: 'Slack',
-      logo: (
-        <svg viewBox="0 0 95 24" width="95" height="24" fill="currentColor">
-          <path d="M5.4 12A2.4 2.4 0 1 1 3 9.6h2.4V12zm1.2 0A2.4 2.4 0 0 1 9 14.4H6.6V12zm0-6.6a2.4 2.4 0 1 1 4.8 0V7.8H6.6V5.4zM9 9a2.4 2.4 0 0 1 2.4 2.4V9H9zm9 3a2.4 2.4 0 1 1 2.4-2.4H18V12zm-1.2 0a2.4 2.4 0 0 1-2.4 2.4H14.4V12zm0-6.6a2.4 2.4 0 1 1-4.8 0V7.8H14.4V5.4zM12 9A2.4 2.4 0 0 1 9.6 11.4V9H12zm18-3.6h3v15h-3V5.4zm7.6 2.4c.5-1 1.6-1.6 3-1.6 2.4 0 3.7 1.6 3.7 4v6.8H41v-6.4c0-1.6-.7-2.4-2-2.4s-2.1.8-2.1 2.4v6.4h-3.3V7.8zm19 4.3H49c0 1.6 1 2.5 2.6 2.5a2.5 2.5 0 0 0 2.2-1.3H57a5.5 5.5 0 0 1-5.3 4c-3.7 0-5.8-2.6-5.8-6 0-3.6 2.2-6.1 5.6-6.1 3.5 0 5.4 2.4 5.4 5.7a6.2 6.2 0 0 1-.1 1.2zm-2.8-2c0-1.2-.6-2.1-1.9-2.1-1.2 0-1.8.9-1.9 2.1zM69.7 7.8v1.2a3 3 0 0 0-2.8-1.5c-2.4 0-4.3 2.1-4.3 4.8 0 2.8 1.9 4.8 4.3 4.8 1.2 0 2.3-.6 2.8-1.5v1.4h3.3V7.8zm-3.8 7a2.3 2.3 0 1 1 0-4.6 2.3 2.3 0 0 1 0 4.6zm13.1-7.2c-.4-.1-.8-.2-1.2-.2-1.5 0-2.3 1-2.3 2.5v7.1h-3.3V7.8h3.2v1.5a3 3 0 0 1 2.5-1.7 4 4 0 0 1 1.3.2z" />
-        </svg>
-      )
+      icon: <SiSlack size={22} />,
+      color: '#4A154B'
     }
   ];
 
   return (
-    <section style={{ padding: '3rem 0', background: 'rgba(15, 23, 42, 0.02)', borderTop: '1px solid rgba(15, 23, 42, 0.04)', borderBottom: '1px solid rgba(15, 23, 42, 0.04)' }}>
+    <section 
+      translate="no" 
+      className="notranslate"
+      style={{ 
+        padding: '3rem 0', 
+        background: 'rgba(15, 23, 42, 0.02)', 
+        borderTop: '1px solid rgba(15, 23, 42, 0.04)', 
+        borderBottom: '1px solid rgba(15, 23, 42, 0.04)' 
+      }}
+    >
       <div className="container">
         <p style={{
           textAlign: 'center',
@@ -71,18 +66,36 @@ const TrustedBy = () => {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 * index }}
-              whileHover={{ scale: 1.05, color: 'var(--text-main)' }}
+              whileHover={{ scale: 1.05 }}
               style={{
-                color: 'rgba(15, 23, 42, 0.35)', // Grayscale start
+                color: 'rgba(15, 23, 42, 0.4)', // Premium grayscale slate
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                transition: 'color 0.3s ease'
+                gap: '0.5rem',
+                transition: 'all 0.3s ease'
+              }}
+              onMouseOver={(e) => {
+                e.currentTarget.style.color = brand.color;
+              }}
+              onMouseOut={(e) => {
+                e.currentTarget.style.color = 'rgba(15, 23, 42, 0.4)';
               }}
               aria-label={brand.name}
+              translate="no"
+              className="notranslate"
             >
-              {brand.logo}
+              {brand.icon}
+              <span style={{
+                fontFamily: 'var(--font-heading)',
+                fontWeight: 700,
+                fontSize: '1.25rem',
+                letterSpacing: '-0.3px',
+                lineHeight: 1
+              }}>
+                {brand.name}
+              </span>
             </motion.div>
           ))}
         </div>
@@ -92,3 +105,4 @@ const TrustedBy = () => {
 };
 
 export default TrustedBy;
+
